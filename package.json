@@ -42,6 +42,6 @@
     "forwarded": "0.1.2",
     "path-to-regexp@0.1": "0.1.13",
     "minimist@0": "0.2.4",
-    "glob": "^14.0.3"
+    "glob": "^14.0.7"
   }
 }
